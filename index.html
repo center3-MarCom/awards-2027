@@ -687,7 +687,7 @@ table.cats tbody tr:nth-child(even) td{background:#FCFAFE}
    Everything else (tabs, counts, timeline, "Open now") updates automatically.
    ===================================================================== */
 
-const LAST_UPDATED = "2026-11-25";
+const LAST_UPDATED = "2026-12-08";
 const CHECKED_ON = "16 Nov 2026";   /* date the award details were last checked against sources */
 const CHANGES = [
   "25 Nov 2026: Updated to the 15 awards selected for the Marcom Plan 2027 (Tier 1–3; international, regional and local). Added W.Media Middle East and The Fast Mode Awards; removed marketing, HR, certification and executive-list awards. MENA Stevie entries filed.",
@@ -747,8 +747,8 @@ const TAB_IC={all:"grid",must:"trophy",strong:"flag",optional:"diamond",free:"ta
    Scores (1–5): prestige, relevance (to center3), chance (of winning), cost (5 = low cost/effort) */
 const AWARDS = [
 { rank:1, name:"Datacloud Global Awards", group:"intl", priority:"must", place:"Cannes", web:"https://awards.datacloudglobalcongress.com/",
-  deadline:{d:"2027-02",est:true}, ceremony:{d:"2027-06-01",est:true,label:"~1–2 Jun 2027",place:"Cannes (Congress 2–4 Jun)"}, opens:{d:"2027-01",est:true},
-  src:"https://www.datacloudglobalcongress.com/", checked:"Datacloud Global Congress 2027 is confirmed for 2–4 Jun 2027 at the Palais des Festivals, Cannes; the awards night date is not final (1 or 2 Jun). 2026 entries closed 19 Feb 2026. 2027 entry window not open yet (waitlist).",
+  deadline:{d:"2027-02",est:true}, ceremony:{d:"2027-06-01",est:true,label:"~1–2 Jun 2027",place:"Cannes (Congress 2–4 Jun)"}, opens:{d:"2026-12",est:true,label:"~mid-Dec 2026"},
+  src:"https://www.datacloudglobalcongress.com/", checked:"Datacloud Global Congress 2027 is confirmed for 2–4 Jun 2027 at the Palais des Festivals, Cannes; the awards night date is not final (1 or 2 Jun). The 2026 cycle opened around 19 Dec 2025 and closed 19 Feb 2026, so the 2027 window is expected to open in mid-December 2026.",
   fee:"Entry fee not published. Ceremony seats and tables are paid separately.", free:false, tags:["infra"],
   scores:{prestige:5,relevance:5,chance:4,cost:3},
   overview:"The flagship awards of the European-led data center industry, presented at Datacloud Global Congress in Cannes.",
@@ -886,14 +886,13 @@ const AWARDS = [
   insight:"Only completed facility builds qualify, and there is no dedicated data center category.",
   cats:[["Sector project categories (e.g. Building, Energy)","A new center3 data center completed before the deadline."]]},
 
-{ rank:13, name:"MENA Stevie Awards", group:"regional", priority:"optional", place:"UAE", web:"https://mena.stevieawards.com", status:"filed",
-  deadline:{d:null,label:"Entries filed (deadline was 26 Nov 2026)"}, ceremony:{d:"2027-04-02",est:true,label:"~2 Apr 2027",place:"Ras Al Khaimah"}, opens:{d:"2026-09-23",label:"Opened 23 Sep 2026"},
+{ rank:13, name:"MENA Stevie Awards", group:"regional", priority:"optional", place:"UAE", web:"https://mena.stevieawards.com",
+  deadline:{d:null,label:"26 Nov 2026 (passed, not entered)"}, ceremony:{d:"2027-04-02",est:true,label:"~2 Apr 2027",place:"Ras Al Khaimah"}, opens:{d:"2026-09-23",label:"Opened 23 Sep 2026"},
   src:"https://mena.stevieawards.com/Enter/winners-fees", checked:"Official 2027 calendar: final deadline 26 Nov 2026; winners fees due 16 Feb 2027; winners announced 18 Feb 2027; banquet April 2027 in Ras Al Khaimah (programme book: 2 Apr).",
   fee:"No entry fee. Winners pay US$595 per win for entries submitted after 29 Oct 2026 (US$555 if submitted by then).", free:true, tags:["mkt"],
   scores:{prestige:2,relevance:3,chance:4,cost:4},
   overview:"Regional edition of the Stevie Awards, with 150+ categories.",
-  track:"center3 entries filed for the 2027 MENA Stevie Awards.",
-  insight:"Entries have been filed. There is no entry fee, but a winners fee applies for each winning category.",
+  insight:"center3 did not enter the 2027 cycle (deadline 26 Nov 2026). Consider it for the next cycle, which usually opens in September. There is no entry fee, but a winners fee applies for each winning category.",
   cats:[["Marketing, sales, innovation and CSR","Choose 2–3 of the strongest 2025–26 campaigns and initiatives (deadline 26 Nov 2026)."]]},
 
 { rank:14, name:"DCS Awards", group:"intl", priority:"optional", place:"London", web:"https://dcsawards.com", status:"open",
