@@ -595,7 +595,7 @@ table.cats tbody tr:nth-child(even) td{background:#FCFAFE}
     <div>
       <div class="eyebrow"><i></i>2027 Awards roadmap · Nov 2026 – Dec 2027</div>
       <h1>Proposed <em>Awards</em><br>for center3</h1>
-      <p class="lead">The 15 international, regional and Saudi awards selected for center3's Marcom Plan 2027. Each award has a tier, a strength score out of 20, recommended categories with the story to submit, and its fees and dates.</p>
+      <p class="lead">The 16 international, regional and Saudi awards selected for center3's Marcom Plan 2027. Each award has a tier, a strength score out of 20, recommended categories with the story to submit, and its fees and dates.</p>
       <div class="upd" id="updated"></div>
     </div>
     <div class="hside">
@@ -617,7 +617,7 @@ table.cats tbody tr:nth-child(even) td{background:#FCFAFE}
 
 <main>
   <section class="strip">
-    <div class="wrap strip-h"><h2>All 15 awards <em>at a glance</em></h2></div>
+    <div class="wrap strip-h"><h2>All 16 awards <em>at a glance</em></h2></div>
     <div class="marquee"><div class="mtrack" id="mtrack"></div></div>
   </section>
   <section class="wrap urgent" aria-labelledby="urgent-h">
@@ -688,7 +688,7 @@ table.cats tbody tr:nth-child(even) td{background:#FCFAFE}
    Everything else (tabs, counts, timeline, "Open now") updates automatically.
    ===================================================================== */
 
-const LAST_UPDATED = "2026-12-10";
+const LAST_UPDATED = "2026-12-21";
 const CHECKED_ON = "16 Nov 2026";   /* date the award details were last checked against sources */
 const CHANGES = [
   "25 Nov 2026: Updated to the 15 awards selected for the Marcom Plan 2027 (Tier 1–3; international, regional and local). Added W.Media Middle East and The Fast Mode Awards; removed marketing, HR, certification and executive-list awards. MENA Stevie entries filed.",
@@ -742,14 +742,14 @@ function catIcon(c){
   for(const [r,n] of rules) if(r.test(nm)) return n;
   for(const [r,n] of rules) if(r.test(t)) return n; return "diamond";
 }
-const TAB_IC={all:"grid",must:"trophy",strong:"flag",optional:"diamond",free:"tag",open:"clock",saudi:"star",mkt:"mega",infra:"dc",timeline:"cal"};
+const TAB_IC={all:"grid",must:"trophy",strong:"flag",optional:"diamond",free:"tag",open:"clock",intl:"globe",regional:"conn",saudi:"star",mkt:"mega",infra:"dc",timeline:"cal"};
 
 /* Tags: infra = Data center, subsea & connectivity | mkt = Marketing & comms | saudi = Saudi & Vision 2030
    Scores (1–5): prestige, relevance (to center3), chance (of winning), cost (5 = low cost/effort) */
 const AWARDS = [
 { rank:1, name:"Datacloud Global Awards", group:"intl", priority:"must", place:"Cannes", web:"https://awards.datacloudglobalcongress.com/",
-  deadline:{d:"2027-02",est:true}, ceremony:{d:"2027-06-01",est:true,label:"~1–2 Jun 2027",place:"Cannes (Congress 2–4 Jun)"}, opens:{d:"2026-12",est:true,label:"~mid-Dec 2026"},
-  src:"https://www.datacloudglobalcongress.com/", checked:"Datacloud Global Congress 2027 is confirmed for 2–4 Jun 2027 at the Palais des Festivals, Cannes; the awards night date is not final (1 or 2 Jun). The 2026 cycle opened around 19 Dec 2025 and closed 19 Feb 2026, so the 2027 window is expected to open in mid-December 2026.",
+  deadline:{d:"2027-02",est:true}, ceremony:{d:"2027-06-01",label:"1 Jun 2027",place:"Cannes (Congress 2–4 Jun)"}, opens:{d:"2026-12",est:true,label:"~mid-Dec 2026"},
+  src:"https://www.datacloudglobalcongress.com/", checked:"Datacloud Global Congress 2027 is confirmed for 2–4 Jun 2027 at the Palais des Festivals, Cannes; the Datacloud Awards take place on 1 Jun 2027 (pre-event day). The 2026 cycle opened around 19 Dec 2025 and closed 19 Feb 2026, so the 2027 window is expected to open in mid-December 2026.",
   fee:"Entry fee not published. Ceremony seats and tables are paid separately.", free:false, tags:["infra"],
   scores:{prestige:5,relevance:5,chance:4,cost:3},
   overview:"The flagship awards of the European-led data center industry, presented at Datacloud Global Congress in Cannes.",
@@ -799,8 +799,8 @@ const AWARDS = [
     ["Best Subsea Cables","EMC West and 2Africa Pearls."]]},
 
 { rank:5, name:"Carrier Community Global Awards", group:"intl", priority:"strong", place:"Berlin", web:"https://carriercommunity.com",
-  deadline:{d:"2027-03",est:true}, ceremony:{d:"2027-06",est:true,place:"Berlin"},
-  src:"https://www.acepeak.com/events/ccga-berlin/", checked:"Last cycle: 10th CC-Global Awards held 16 Jun 2026 at Metropol Berlin. Nomination deadline not published.",
+  deadline:{d:"2027-03",est:true}, ceremony:{d:"2027-06-22",label:"22 Jun 2027",place:"Berlin"},
+  src:"https://www.acepeak.com/events/ccga-berlin/", checked:"Last cycle: 10th CC-Global Awards held 16 Jun 2026 at Metropol Berlin. CCGA 2027 is listed on carriercommunity.com for 22 Jun 2027 in Berlin. Nomination dates not published yet.",
   fee:"Entry fee not published. Ceremony seats are paid separately.", free:false, tags:["infra"],
   scores:{prestige:3,relevance:5,chance:3,cost:3},
   overview:"Awards from the global wholesale carrier community.",
@@ -897,8 +897,8 @@ const AWARDS = [
   cats:[["Marketing, sales, innovation and CSR","Choose 2–3 of the strongest 2025–26 campaigns and initiatives (deadline 26 Nov 2026)."]]},
 
 { rank:14, name:"DCS Awards", group:"intl", priority:"optional", place:"London", web:"https://dcsawards.com", status:"open",
-  deadline:{d:"2027-02-05",label:"5 Feb 2027 (provisional)"}, ceremony:{d:"2027-05-13",place:"London"}, opens:{d:"2026-09",label:"Open now (since Sep 2026)"},
-  src:"https://dcsawards.com/key-dates", checked:"Official key dates: nominations close 5 Feb 2027 (17:30 GMT, page layout ambiguous so treat as provisional); public voting 12 Mar–16 Apr 2027; ceremony 13 May 2027, London. Nomination appears free.",
+  deadline:{d:"2027-02-05",label:"5 Feb 2027 (provisional)"}, ceremony:{d:"2027-05-13",place:"Leonardo Royal Hotel, London Tower Bridge"}, opens:{d:"2026-09",label:"Open now (since Sep 2026)"},
+  src:"https://dcsawards.com/key-dates", checked:"Official key dates: nominations close 5 Feb 2027 (17:30 GMT, page layout ambiguous so treat as provisional); public voting 12 Mar–16 Apr 2027; ceremony 13 May 2027, Leonardo Royal Hotel London Tower Bridge. Free to enter, no limit on entries.",
   fee:"Free to enter. Ceremony seats and tables are paid separately.", free:true, tags:["infra"],
   scores:{prestige:2,relevance:4,chance:4,cost:4},
   overview:"UK-based data center solutions awards.",
@@ -917,12 +917,24 @@ const AWARDS = [
   insight:"Up to four winners per category, which improves our chances. Data Center Operators is a relevant category.",
   cats:[
     ["Data Center Operators","center3's data center portfolio and 2027 capacity growth."],
-    ["Connectivity / wholesale categories","EMC West and the 2Africa Pearls landing in KSA."]]}
+    ["Connectivity / wholesale categories","EMC West and the 2Africa Pearls landing in KSA."]]},
+
+{ rank:16, name:"Entelligencia Awards", group:"intl", priority:"optional", place:"Online (UK magazine)", web:"mailto:adam@entelligencia.co.uk",
+  deadline:{d:"2027-11-03",est:true,label:"~3 Nov 2027 (nominations)"}, ceremony:{d:"2027-12-01",est:true,label:"~1 Dec 2027 (results announced)",place:"Online"},
+  checked:"Run by Entelligencia Magazine. The magazine selects winners from its own research and industry nominations, with no entry file to submit. 2027 dates are estimated from the last cycle. Contact: adam@entelligencia.co.uk",
+  fee:"Not published.", free:false, tags:["infra"],
+  scores:{prestige:2,relevance:3,chance:3,cost:4},
+  overview:"Recognition awards from Entelligencia Magazine, naming the world's best companies and leaders in data centers and digital infrastructure.",
+  insight:"No submission file is needed: the magazine selects winners itself. Make sure center3 is nominated and on the magazine's radar before early November 2027.",
+  cats:[
+    ["World's Best – Data Center Operators","center3's data center portfolio and 2027 capacity growth."],
+    ["Data Center Project of the Year","The newest center3 data center completed in 2026–27."],
+    ["Marketing Campaign of the Year","center3's strongest 2027 marketing campaign."]]}
 
 ];
 
 /* Suggested lead team for each award (by rank) */
-const LEAD = {"1": "MarCom + Data Center Operations", "2": "Data Center Engineering + Sustainability", "3": "MarCom + Connectivity (align with stc)", "4": "MarCom", "5": "Connectivity & Wholesale", "6": "Connectivity & Wholesale", "7": "Procurement & Supply Chain", "8": "Data Center Engineering", "9": "Strategy + CEO Office", "10": "Quality & Excellence", "11": "Data Center Engineering + CEO Office", "12": "Projects & Construction", "13": "MarCom", "14": "Data Center Security", "15": "MarCom + Connectivity"};
+const LEAD = {"1": "MarCom + Data Center Operations", "2": "Data Center Engineering + Sustainability", "3": "MarCom + Connectivity (align with stc)", "4": "MarCom", "5": "Connectivity & Wholesale", "6": "Connectivity & Wholesale", "7": "Procurement & Supply Chain", "8": "Data Center Engineering", "9": "Strategy + CEO Office", "10": "Quality & Excellence", "11": "Data Center Engineering + CEO Office", "12": "Projects & Construction", "13": "MarCom", "14": "Data Center Security", "15": "MarCom + Connectivity", "16": "MarCom + Data Center Operations"};
 
 /* ===================== Do not edit below this line ===================== */
 const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
@@ -952,12 +964,14 @@ function urgency(a){
 AWARDS.forEach(a=>{ a.urg=urgency(a); a.total=total(a); });
 
 const TABS = [
-  {id:"all", label:"All awards", f:()=>true, intro:"The <b>15 awards</b> selected for the Marcom Plan 2027, grouped into international, regional and local awards. Each award has a tier. Select <b>Full details</b> on any card to see everything about it."},
+  {id:"all", label:"All awards", f:()=>true, intro:"The <b>16 awards</b> selected for the Marcom Plan 2027, grouped into international, regional and local awards. Each award has a tier. Select <b>Full details</b> on any card to see everything about it."},
   {id:"must", label:"Tier 1", f:a=>a.priority==="must", intro:"<b>Tier 1:</b> the 3 awards center3 should prioritise in 2027, based on prestige, relevance and our track record."},
   {id:"strong", label:"Tier 2", f:a=>a.priority==="strong", intro:"<b>Tier 2:</b> strong awards that add clear value for center3 after Tier 1."},
   {id:"optional", label:"Tier 3", f:a=>a.priority==="optional", intro:"<b>Tier 3:</b> awards to enter when the team has capacity and a strong story ready."},
   {id:"free", label:"Free to enter", f:a=>a.free, intro:"Awards with <b>no entry fee</b>. Ceremony seats, or a fee charged only if we win, may still apply. Details are on each card."},
   {id:"open", label:"Open now", f:a=>!!a.urg, intro:"Awards with <b>registration open now</b>, or a deadline in the next 3 months. Estimated deadlines (~) should be confirmed on the award's website."},
+  {id:"intl", label:"International", f:a=>a.group==="intl", intro:"<b>International awards</b> run by global industry media and organisers, with ceremonies mainly in London, Cannes and Berlin."},
+  {id:"regional", label:"Regional", f:a=>a.group==="regional", intro:"<b>Regional awards</b> covering the Middle East and North Africa."},
   {id:"saudi", label:"Saudi awards", f:a=>a.group==="local", intro:"<b>Saudi national awards</b> linked to Vision 2030: local content, quality and digital infrastructure."},
   {id:"timeline", label:"Timeline", f:()=>true, intro:"Month by month from <b>November 2026</b>: submission deadlines and award ceremonies."}
 ];
